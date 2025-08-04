@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+venv/
+__pycache__/
+*.pyc
+
+# Environment & Config
+.env
+.env.local
+config.local.*
+
+# Data & Logs
+data/
+logs/
+*.log
+cache/
+backups/
+
+# Build artifacts
+dist/
+build/
+.next/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Personal files
+personal/
+private/
+secrets/
+
+# Testing
+coverage/
+.pytest_cache/
